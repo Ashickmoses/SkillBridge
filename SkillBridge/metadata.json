@@ -1,6 +1,0 @@
-{
-  "name": "SkillBridge – Career Portal",
-  "description": "Full-stack career portal for college students, freshers, recruiters, and administrators to discover jobs, internships, manage resumes, and track applications.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
